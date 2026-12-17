@@ -64,7 +64,7 @@ done
 # 4. Link. -R re-stows, so running this again is safe. -n only simulates.
 log "stow: ${PACKAGES[*]}"
 if [ "$DRY_RUN" = 1 ]; then
-  stow -n -v -R -d "$DOTFILES_DIR" -t "$HOME" "${PACKAGES[@]}" || warn "stow simulation found conflicts (expected before backups run)"
+  printf '   [dry-run] stow -v -R -d %s -t %s %s\n' "$DOTFILES_DIR" "$HOME" "${PACKAGES[*]}"
 else
   stow -v -R -d "$DOTFILES_DIR" -t "$HOME" "${PACKAGES[@]}"
   [ -L "$HOME/.claude/settings.json" ] || warn "$HOME/.claude/settings.json is not a symlink"

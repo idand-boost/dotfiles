@@ -9,6 +9,7 @@
     "deny": [],
     "defaultMode": "auto"
   },
+  "model": "sonnet",
   "disableClaudeAiConnectors": false,
   "disableBundledSkills": false,
   "hooks": {
@@ -99,6 +100,5 @@
   "skipWorkflowUsageWarning": true,
   "switchModelsOnFlag": true,
   "agentPushNotifEnabled": true,
-  "mcpServers": {},
-  "model": "haiku"
+  "mcpServers": {}
 }

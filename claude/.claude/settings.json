@@ -98,7 +98,9 @@
   "tui": "fullscreen",
   "skipDangerousModePermissionPrompt": true,
   "skipWorkflowUsageWarning": true,
+  "autoCompactEnabled": true,
   "switchModelsOnFlag": true,
   "agentPushNotifEnabled": true,
-  "mcpServers": {}
+  "mcpServers": {},
+  "theme": "auto"
 }

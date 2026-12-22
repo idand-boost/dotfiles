@@ -7,7 +7,7 @@ input=$(cat)
 cwd=$(echo "$input" | jq -r '.workspace.current_dir // .cwd // empty')
 model=$(echo "$input" | jq -r '.model.display_name // empty')
 input=$(echo "$input" | jq -r '.context_window.total_input_tokens // 0')
-CAP=200000
+CAP=400000
 
 used_int=$(( input * 100 / CAP ))
 

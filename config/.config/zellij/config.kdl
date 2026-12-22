@@ -5,6 +5,13 @@ keybinds preset="unlock-first" secondary="Ctrl Alt" {
         bind "Ctrl Alt x" { CloseFocus; }
         bind "Ctrl Alt t" { NewTab; }
         bind "Ctrl Alt d" { Detach; }
+        bind "Ctrl Alt w" {  // session manager (Ctrl g o w)
+            LaunchOrFocusPlugin "session-manager" {
+                floating true
+                move_to_focused_tab true
+            }
+            SwitchToMode "locked"
+        }
     }
 }
 

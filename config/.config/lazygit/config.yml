@@ -1,2 +1,6 @@
 # Lazygit config. Managed in dotfiles; symlinked into the macOS config dir.
 # Settings: https://github.com/jesseduffield/lazygit/blob/master/docs/Config.md
+
+keybinding:
+  universal:
+    jumpToFile: <ctrl+f> # default ctrl+g is taken by zellij

@@ -85,7 +85,7 @@ bindkey '^[[B' down-line-or-search
 # Add wisely, as too many plugins slow down shell startup.
 # zsh-ai: natural language -> shell command via local Ollama
 export ZSH_AI_PROVIDER="ollama"
-export ZSH_AI_OLLAMA_MODEL="qwen3:1.7b"
+export ZSH_AI_OLLAMA_MODEL="qwen3.8:27b-mlx"
 
 plugins=(zsh-autosuggestions zsh-syntax-highlighting git zoxide web-search zsh-ai)
 

@@ -3,11 +3,10 @@
   "agentPushNotifEnabled": true,
   "autoCompactEnabled": true,
   "autoUpdatesChannel": "latest",
-  "disableArtifact": false,
-  "disableBundledSkills": false,
+  "disableBundledSkills": true,
   "disableClaudeAiConnectors": false,
   "disableRemoteControl": false,
-  "disableWorkflows": false,
+  "disableWorkflows": true,
   "effortLevel": "medium",
   "enabledPlugins": {
     "caveman@caveman": true,
@@ -17,19 +16,14 @@
   "env": {
     "CLAUDE_CODE_ENABLE_TELEMETRY": "1",
     "ENABLE_CLAUDEAI_MCP_SERVERS": "false",
-    "OTEL_METRICS_EXPORTER": "otlp"
+    "OTEL_METRICS_EXPORTER": "otlp",
+    "CAVEMAN_DEFAULT_MODE": "ultracave"
   },
   "extraKnownMarketplaces": {
     "agentic-monday": {
       "source": {
         "source": "git",
         "url": "https://github.com/mondaycom/agentic-monday.git"
-      }
-    },
-    "caveman": {
-      "source": {
-        "repo": "JuliusBrussee/caveman",
-        "source": "github"
       }
     },
     "composio": {
@@ -41,6 +35,12 @@
     "nx-claude-plugins": {
       "source": {
         "repo": "nrwl/nx-ai-agents-config",
+        "source": "github"
+      }
+    },
+    "caveman": {
+      "source": {
+        "repo": "JuliusBrussee/caveman",
         "source": "github"
       }
     }
@@ -56,30 +56,6 @@
         ],
         "matcher": ""
       }
-    ],
-    "SessionStart": [
-      {
-        "hooks": [
-          {
-            "command": "node ~/.claude/hooks/caveman-activate.js",
-            "statusMessage": "Loading caveman mode...",
-            "timeout": 5,
-            "type": "command"
-          }
-        ]
-      }
-    ],
-    "UserPromptSubmit": [
-      {
-        "hooks": [
-          {
-            "command": "node ~/.claude/hooks/caveman-mode-tracker.js",
-            "statusMessage": "Tracking caveman mode...",
-            "timeout": 5,
-            "type": "command"
-          }
-        ]
-      }
     ]
   },
   "mcpServers": {},
@@ -91,7 +67,10 @@
   },
   "permissions": {
     "defaultMode": "auto",
-    "deny": []
+    "deny": [
+      "NotebookEdit",
+      "CronCreate"
+    ]
   },
   "skipDangerousModePermissionPrompt": true,
   "skipWorkflowUsageWarning": true,
@@ -101,5 +80,36 @@
   },
   "switchModelsOnFlag": true,
   "theme": "auto",
-  "tui": "fullscreen"
+  "tui": "fullscreen",
+  "skillOverrides": {
+    "anthropic-skills:built-in-browser": "name-only",
+    "built-in-browser": "name-only",
+    "anthropic-skills:chrome-browser": "name-only",
+    "chrome-browser": "name-only",
+    "anthropic-skills:computer-use": "name-only",
+    "computer-use": "name-only",
+    "anthropic-skills:deep-research": "name-only",
+    "deep-research": "name-only",
+    "anthropic-skills:docs": "name-only",
+    "docs": "name-only",
+    "anthropic-skills:docx": "name-only",
+    "docx": "name-only",
+    "anthropic-skills:google-workspace": "name-only",
+    "google-workspace": "name-only",
+    "anthropic-skills:import-memory": "name-only",
+    "import-memory": "name-only",
+    "anthropic-skills:morning": "name-only",
+    "morning": "name-only",
+    "anthropic-skills:pdf": "name-only",
+    "pdf": "name-only",
+    "anthropic-skills:pptx": "name-only",
+    "pptx": "name-only",
+    "anthropic-skills:skill-creator": "name-only",
+    "skill-creator": "name-only",
+    "anthropic-skills:xlsx": "name-only",
+    "xlsx": "name-only"
+  },
+  "syncClaudeAiSkills": false,
+  "syncClaudeAiPlugins": false,
+  "enableArtifact": false
 }

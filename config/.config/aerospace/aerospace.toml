@@ -8,9 +8,9 @@ persistent-workspaces = ['1', '2', '3', '4', '5', '6', '7', '8', '9', 'D']
 # You can use it to add commands that run after AeroSpace startup.
 # Available commands : https://nikitabobko.github.io/AeroSpace/commands
 after-startup-command = [
-    # JankyBorders has a built-in detection of already running process,
-    # so it won't be run twice on AeroSpace restart
-    # 'exec-and-forget borders active_color=0xff5ca0ea inactive_color=0xff494d64 width=5.0',
+  # JankyBorders has a built-in detection of already running process,
+  # so it won't be run twice on AeroSpace restart
+  # 'exec-and-forget borders active_color=0xff5ca0ea inactive_color=0xff494d64 width=5.0',
 ]
 
 # Start AeroSpace at login
@@ -48,11 +48,10 @@ on-focus-changed = 'move-mouse window-lazy-center'
 automatically-unhide-macos-hidden-apps = false
 
 
-
 # Possible values: (qwerty|dvorak|colemak)
 # See https://nikitabobko.github.io/AeroSpace/guide#key-mapping
 [key-mapping]
-    preset = 'qwerty'
+preset = 'qwerty'
 
 # Gaps between windows (inner-*) and between monitor edges (outer-*).
 # Possible values:
@@ -63,12 +62,12 @@ automatically-unhide-macos-hidden-apps = false
 #                 See:
 #                 https://nikitabobko.github.io/AeroSpace/guide#assign-workspaces-to-monitors
 [gaps]
-    inner.horizontal = 10
-    inner.vertical =   10
-    outer.left =       5
-    outer.bottom =     5
-    outer.top =        5
-    outer.right =      5
+inner.horizontal = 10
+inner.vertical = 10
+outer.left = 5
+outer.bottom = 5
+outer.top = 5
+outer.right = 5
 
 # 'main' binding mode declaration
 # See: https://nikitabobko.github.io/AeroSpace/guide#binding-modes
@@ -76,220 +75,222 @@ automatically-unhide-macos-hidden-apps = false
 # Fallback value (if you omit the key): mode.main.binding = {}
 [mode.main.binding]
 
-    # All possible keys:
-    # - Letters.        a, b, c, ..., z
-    # - Numbers.        0, 1, 2, ..., 9
-    # - Keypad numbers. keypad0, keypad1, keypad2, ..., keypad9
-    # - F-keys.         f1, f2, ..., f20
-    # - Special keys.   minus, equal, period, comma, slash, backslash, quote, semicolon,
-    #                   backtick, leftSquareBracket, rightSquareBracket, space, enter, esc,
-    #                   backspace, tab, pageUp, pageDown, home, end, forwardDelete,
-    #                   sectionSign (ISO keyboards only, european keyboards only)
-    # - Keypad special. keypadClear, keypadDecimalMark, keypadDivide, keypadEnter, keypadEqual,
-    #                   keypadMinus, keypadMultiply, keypadPlus
-    # - Arrows.         left, down, up, right
+# All possible keys:
+# - Letters.        a, b, c, ..., z
+# - Numbers.        0, 1, 2, ..., 9
+# - Keypad numbers. keypad0, keypad1, keypad2, ..., keypad9
+# - F-keys.         f1, f2, ..., f20
+# - Special keys.   minus, equal, period, comma, slash, backslash, quote, semicolon,
+#                   backtick, leftSquareBracket, rightSquareBracket, space, enter, esc,
+#                   backspace, tab, pageUp, pageDown, home, end, forwardDelete,
+#                   sectionSign (ISO keyboards only, european keyboards only)
+# - Keypad special. keypadClear, keypadDecimalMark, keypadDivide, keypadEnter, keypadEqual,
+#                   keypadMinus, keypadMultiply, keypadPlus
+# - Arrows.         left, down, up, right
 
-    # All possible modifiers: cmd, alt, ctrl, shift
+# All possible modifiers: cmd, alt, ctrl, shift
 
-    # All possible commands: https://nikitabobko.github.io/AeroSpace/commands
+# All possible commands: https://nikitabobko.github.io/AeroSpace/commands
 
-    # See: https://nikitabobko.github.io/AeroSpace/commands#exec-and-forget
-    # You can uncomment the following lines to open up terminal with alt + enter shortcut
-    # (like in i3)
-    # alt-enter = '''exec-and-forget osascript -e '
-    # tell application "Terminal"
-    #     do script
-    #     activate
-    # end tell'
-    # '''
+# See: https://nikitabobko.github.io/AeroSpace/commands#exec-and-forget
+# You can uncomment the following lines to open up terminal with alt + enter shortcut
+# (like in i3)
+# alt-enter = '''exec-and-forget osascript -e '
+# tell application "Terminal"
+#     do script
+#     activate
+# end tell'
+# '''
 
-    # See: https://nikitabobko.github.io/AeroSpace/commands#layout
-    alt-slash = 'layout tiles horizontal vertical'
-    alt-comma = 'layout accordion horizontal vertical'
+# See: https://nikitabobko.github.io/AeroSpace/commands#layout
+alt-slash = 'layout tiles horizontal vertical'
+alt-comma = 'layout accordion horizontal vertical'
 
-    # See: https://nikitabobko.github.io/AeroSpace/commands#focus
-    alt-h = 'focus dfs-prev --wrap-around'
-    alt-j = 'focus down'
-    alt-k = 'focus up'
-    alt-l = 'focus dfs-next --wrap-around'
+# See: https://nikitabobko.github.io/AeroSpace/commands#focus
+alt-h = 'focus dfs-prev --wrap-around'
+alt-j = 'focus down'
+alt-k = 'focus up'
+alt-l = 'focus dfs-next --wrap-around'
 
-    # See: https://nikitabobko.github.io/AeroSpace/commands#move
-    alt-shift-h = 'move left'
-    alt-shift-j = 'move down'
-    alt-shift-k = 'move up'
-    alt-shift-l = 'move right'
+# See: https://nikitabobko.github.io/AeroSpace/commands#move
+alt-shift-h = 'move left'
+alt-shift-j = 'move down'
+alt-shift-k = 'move up'
+alt-shift-l = 'move right'
 
-    # See: https://nikitabobko.github.io/AeroSpace/commands#resize
-    alt-minus = 'resize smart -100'
-    alt-equal = 'resize smart +100'
+# See: https://nikitabobko.github.io/AeroSpace/commands#resize
+alt-minus = 'resize smart -100'
+alt-equal = 'resize smart +100'
 
-    # See: https://nikitabobko.github.io/AeroSpace/commands#workspace
-    alt-1 = 'workspace 1'
-    alt-2 = 'workspace 2'
-    alt-3 = 'workspace 3'
-    alt-4 = 'workspace 4'
-    alt-5 = 'workspace 5'
-    alt-6 = 'workspace 6'
-    alt-7 = 'workspace 7'
-    alt-8 = 'workspace 8'
-    alt-9 = 'workspace 9'
-    alt-d = 'workspace D' # D is for "Desktop" workspace
+# See: https://nikitabobko.github.io/AeroSpace/commands#workspace
+alt-1 = 'workspace 1'
+alt-2 = 'workspace 2'
+alt-3 = 'workspace 3'
+alt-4 = 'workspace 4'
+alt-5 = 'workspace 5'
+alt-6 = 'workspace 6'
+alt-7 = 'workspace 7'
+alt-8 = 'workspace 8'
+alt-9 = 'workspace 9'
+alt-d = 'workspace D' # D is for "Desktop" workspace
 
-    alt-m = 'workspace next --wrap-around'
-    alt-n = 'workspace prev --wrap-around'
+alt-m = 'workspace next --wrap-around'
+alt-n = 'workspace prev --wrap-around'
 
 
-    # See: https://nikitabobko.github.io/AeroSpace/commands#move-node-to-workspace
-    alt-shift-1 = 'move-node-to-workspace 1'
-    alt-shift-2 = 'move-node-to-workspace 2'
-    alt-shift-3 = 'move-node-to-workspace 3'
-    alt-shift-4 = 'move-node-to-workspace 4'
-    alt-shift-5 = 'move-node-to-workspace 5'
-    alt-shift-6 = 'move-node-to-workspace 6'
-    alt-shift-7 = 'move-node-to-workspace 7'
-    alt-shift-8 = 'move-node-to-workspace 8'
-    alt-shift-9 = 'move-node-to-workspace 9'
-    alt-shift-d = 'move-node-to-workspace D'
+# See: https://nikitabobko.github.io/AeroSpace/commands#move-node-to-workspace
+alt-shift-1 = 'move-node-to-workspace 1'
+alt-shift-2 = 'move-node-to-workspace 2'
+alt-shift-3 = 'move-node-to-workspace 3'
+alt-shift-4 = 'move-node-to-workspace 4'
+alt-shift-5 = 'move-node-to-workspace 5'
+alt-shift-6 = 'move-node-to-workspace 6'
+alt-shift-7 = 'move-node-to-workspace 7'
+alt-shift-8 = 'move-node-to-workspace 8'
+alt-shift-9 = 'move-node-to-workspace 9'
+alt-shift-d = 'move-node-to-workspace D'
 
-    # Toggles the current window in focus fullscreen
-    alt-f = 'fullscreen'
+# Toggles the current window in focus fullscreen
+alt-f = 'fullscreen'
 
-    # captures the current screen and puts it to clipboard
-    alt-shift-s = 'exec-and-forget screencapture -i -c'
+# captures the current screen and puts it to clipboard
+alt-shift-s = 'exec-and-forget screencapture -i -c'
 
-    # See: https://nikitabobko.github.io/AeroSpace/commands#workspace-back-and-forth
-    alt-tab = 'workspace-back-and-forth'
-    # See: https://nikitabobko.github.io/AeroSpace/commands#move-workspace-to-monitor
-    alt-shift-tab = 'move-workspace-to-monitor --wrap-around next'
+# See: https://nikitabobko.github.io/AeroSpace/commands#workspace-back-and-forth
+alt-tab = 'workspace-back-and-forth'
+# See: https://nikitabobko.github.io/AeroSpace/commands#move-workspace-to-monitor
+alt-shift-tab = 'move-workspace-to-monitor --wrap-around next'
 
-    # See: https://nikitabobko.github.io/AeroSpace/commands#mode
-    # Mode 'service' is used to control the aerospace system services like reset config or join windows
-    alt-shift-semicolon = 'mode service'
-    # Mode 'apps' is used to open up applications
-    alt-shift-space = 'mode apps'
+# See: https://nikitabobko.github.io/AeroSpace/commands#mode
+# Mode 'service' is used to control the aerospace system services like reset config or join windows
+alt-shift-semicolon = 'mode service'
+# Mode 'apps' is used to open up applications
+alt-shift-space = 'mode apps'
 
 # 'service' binding mode declaration.
 # See: https://nikitabobko.github.io/AeroSpace/guide#binding-modes
 [mode.service.binding]
-    esc = ['reload-config', 'mode main']
-    r = ['flatten-workspace-tree', 'mode main'] # reset layout
-    f = ['layout floating tiling', 'mode main'] # Toggle between floating and tiling layout
-    backspace = ['close-all-windows-but-current', 'mode main']
+esc = ['reload-config', 'mode main']
+r = ['flatten-workspace-tree', 'mode main'] # reset layout
+f = [
+  'layout floating tiling',
+  'mode main',
+] # Toggle between floating and tiling layout
+backspace = ['close-all-windows-but-current', 'mode main']
 
-    # sticky is not yet supported https://github.com/nikitabobko/AeroSpace/issues/2
-    #s = ['layout sticky tiling', 'mode main']
+# sticky is not yet supported https://github.com/nikitabobko/AeroSpace/issues/2
+#s = ['layout sticky tiling', 'mode main']
 
-    alt-shift-h = ['join-with left', 'mode main']
-    alt-shift-j = ['join-with down', 'mode main']
-    alt-shift-k = ['join-with up', 'mode main']
-    alt-shift-l = ['join-with right', 'mode main']
+alt-shift-h = ['join-with left', 'mode main']
+alt-shift-j = ['join-with down', 'mode main']
+alt-shift-k = ['join-with up', 'mode main']
+alt-shift-l = ['join-with right', 'mode main']
 
-    down = 'volume down'
-    up = 'volume up'
-    shift-down = ['volume set 0', 'mode main']
+down = 'volume down'
+up = 'volume up'
+shift-down = ['volume set 0', 'mode main']
 
 [mode.apps.binding]
-    t = ['exec-and-forget open -a Ghostty', 'mode main']
-    s = ['exec-and-forget open -a "System Settings"', 'mode main']
-    l = ['exec-and-forget open -a Slack', 'mode main']
-    p = ['exec-and-forget open -a Postman', 'mode main']
-    w = ['exec-and-forget open -a WhatsApp', 'mode main']
-    f = ['exec-and-forget open -a Finder', 'mode main']
-    n = ['exec-and-forget open -a Notes', 'mode main']
-    g = ['exec-and-forget open -a "Google Chrome"', 'mode main']
-    c = ['exec-and-forget open -a "Visual Studio Code"', 'mode main']
-    m = ['exec-and-forget open -a Spotify', 'mode main']
+t = ['exec-and-forget open -a Ghostty', 'mode main']
+s = ['exec-and-forget open -a "System Settings"', 'mode main']
+l = ['exec-and-forget open -a Slack', 'mode main']
+p = ['exec-and-forget open -a Postman', 'mode main']
+w = ['exec-and-forget open -a WhatsApp', 'mode main']
+f = ['exec-and-forget open -a Finder', 'mode main']
+n = ['exec-and-forget open -a Notes', 'mode main']
+g = ['exec-and-forget open -a "Google Chrome"', 'mode main']
+c = ['exec-and-forget open -a "Visual Studio Code"', 'mode main']
+m = ['exec-and-forget open -a Spotify', 'mode main']
 
 # 'on-window-detected' callbacks.
 # These commands are run when a new window is detected and puts them in the right workspace.
 [[on-window-detected]]
-    # Finder
-    if.app-id = 'com.apple.finder'
-    run = ['layout floating', 'move-node-to-workspace D']
+# Finder
+if.app-id = 'com.apple.finder'
+run = ['layout floating', 'move-node-to-workspace D']
 
 [[on-window-detected]]
-    # System Settings
-    if.app-id = 'com.apple.systempreferences'
-    run = ['layout floating', 'move-node-to-workspace D']
+# System Settings
+if.app-id = 'com.apple.systempreferences'
+run = ['layout floating', 'move-node-to-workspace D']
 
 [[on-window-detected]]
-    # Chrome
-    if.app-id = 'com.google.Chrome'
-    run = 'move-node-to-workspace 1'
+# Chrome
+if.app-id = 'com.google.Chrome'
+run = 'move-node-to-workspace 1'
 
 [[on-window-detected]]
-    # Claude
-    if.app-id = 'com.anthropic.claudefordesktop'
-    run = 'move-node-to-workspace 2'
+# Claude
+if.app-id = 'com.anthropic.claudefordesktop'
+run = 'move-node-to-workspace 2'
 
 [[on-window-detected]]
-    # VSCode
-    if.app-id = 'com.microsoft.VSCode'
-    run = 'move-node-to-workspace 3'
+# VSCode
+if.app-id = 'com.microsoft.VSCode'
+run = 'move-node-to-workspace 3'
 
 [[on-window-detected]]
-    # iTerm2
-    if.app-id = 'com.googlecode.iterm2'
-    run = 'move-node-to-workspace 3'
+# iTerm2
+if.app-id = 'com.googlecode.iterm2'
+run = 'move-node-to-workspace 3'
 
 [[on-window-detected]]
-    # Ghostty
-    if.app-id = 'com.mitchellh.ghostty'
-    run = 'move-node-to-workspace 3'
+# Ghostty
+if.app-id = 'com.mitchellh.ghostty'
+run = 'move-node-to-workspace 3'
 
 [[on-window-detected]]
-    # Terminal
-    if.app-id = 'com.apple.Terminal'
-    run = 'move-node-to-workspace 3'
+# Terminal
+if.app-id = 'com.apple.Terminal'
+run = 'move-node-to-workspace 3'
 
 [[on-window-detected]]
-    # Warp
-    if.app-id = 'dev.warp.Warp-Stable'
-    run = 'move-node-to-workspace 3'
+# Warp
+if.app-id = 'dev.warp.Warp-Stable'
+run = 'move-node-to-workspace 3'
 
 [[on-window-detected]]
-    # Postman
-    if.app-id = 'com.postmanlabs.mac'
-    run = 'move-node-to-workspace 4'
+# Postman
+if.app-id = 'com.postmanlabs.mac'
+run = 'move-node-to-workspace 4'
 
 [[on-window-detected]]
-    # Docker Desktop
-    if.app-id = 'com.electron.dockerdesktop'
-    run = 'move-node-to-workspace 4'
+# Docker Desktop
+if.app-id = 'com.electron.dockerdesktop'
+run = 'move-node-to-workspace 4'
 
 [[on-window-detected]]
-    # MongoDB Compass
-    if.app-id = 'com.mongodb.compass'
-    run = 'move-node-to-workspace 4'
+# MongoDB Compass
+if.app-id = 'com.mongodb.compass'
+run = 'move-node-to-workspace 4'
 
 [[on-window-detected]]
-    # Slack
-    if.app-id = 'com.tinyspeck.slackmacgap'
-    run = 'move-node-to-workspace 5'
+# Slack
+if.app-id = 'com.tinyspeck.slackmacgap'
+run = 'move-node-to-workspace 5'
 
 [[on-window-detected]]
-    # Whatsapp
-    if.app-id = 'net.whatsapp.WhatsApp'
-    run = 'move-node-to-workspace 5'
+# Whatsapp
+if.app-id = 'net.whatsapp.WhatsApp'
+run = 'move-node-to-workspace 5'
 
 [[on-window-detected]]
-    # Notes
-    if.app-id = 'com.apple.Notes'
-    run = 'move-node-to-workspace 6'
+# Notes
+if.app-id = 'com.apple.Notes'
+run = 'move-node-to-workspace 6'
 
 [[on-window-detected]]
-    # Obsidian
-    if.app-id = 'md.obsidian'
-    run = 'move-node-to-workspace 6'
+# Obsidian
+if.app-id = 'md.obsidian'
+run = 'move-node-to-workspace 6'
 
 [[on-window-detected]]
-    # Spotify
-    if.app-id = 'com.spotify.client'
-    run = 'move-node-to-workspace 7'
+# Spotify
+if.app-id = 'com.spotify.client'
+run = 'move-node-to-workspace 7'
 
 
 [[on-window-detected]]
-    # Zoom
-    if.app-id = 'us.zoom.xos'
-    run = 'move-node-to-workspace 9'
-
+# Zoom
+if.app-id = 'us.zoom.xos'
+run = 'move-node-to-workspace 9'

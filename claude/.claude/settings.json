@@ -1,29 +1,78 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-settings.json",
-  "agentPushNotifEnabled": true,
-  "autoCompactEnabled": true,
-  "autoUpdatesChannel": "latest",
-  "disableBundledSkills": true,
+  "syncClaudeAiSkills": false,
+  "syncClaudeAiPlugins": false,
+  "env": {
+    "CAVEMAN_DEFAULT_MODE": "ultracave",
+    "CLAUDE_CODE_ENABLE_TELEMETRY": "1",
+    "ENABLE_CLAUDEAI_MCP_SERVERS": "false",
+    "OTEL_METRICS_EXPORTER": "otlp"
+  },
+  "permissions": {
+    "deny": [
+      "NotebookEdit",
+      "CronCreate"
+    ],
+    "defaultMode": "auto"
+  },
+  "model": "sonnet",
   "disableClaudeAiConnectors": false,
+  "skillOverrides": {
+    "anthropic-skills:built-in-browser": "name-only",
+    "anthropic-skills:chrome-browser": "name-only",
+    "anthropic-skills:computer-use": "name-only",
+    "anthropic-skills:deep-research": "name-only",
+    "anthropic-skills:docs": "name-only",
+    "anthropic-skills:docx": "name-only",
+    "anthropic-skills:google-workspace": "name-only",
+    "anthropic-skills:import-memory": "name-only",
+    "anthropic-skills:morning": "name-only",
+    "anthropic-skills:pdf": "name-only",
+    "anthropic-skills:pptx": "name-only",
+    "anthropic-skills:skill-creator": "name-only",
+    "anthropic-skills:xlsx": "name-only",
+    "built-in-browser": "name-only",
+    "chrome-browser": "name-only",
+    "computer-use": "name-only",
+    "deep-research": "name-only",
+    "docs": "name-only",
+    "docx": "name-only",
+    "google-workspace": "name-only",
+    "import-memory": "name-only",
+    "morning": "name-only",
+    "pdf": "name-only",
+    "pptx": "name-only",
+    "skill-creator": "name-only",
+    "xlsx": "name-only"
+  },
+  "disableBundledSkills": true,
+  "preferredNotifChannel": "auto",
+  "worktree": {
+    "bgIsolation": "none"
+  },
   "disableRemoteControl": false,
   "disableWorkflows": true,
-  "effortLevel": "medium",
+  "enableArtifact": false,
+  "statusLine": {
+    "type": "command",
+    "command": "bash ~/.claude/statusline-command.sh"
+  },
   "enabledPlugins": {
     "caveman@caveman": true,
     "composio@composio": false,
     "gopls-lsp@claude-plugins-official": false
-  },
-  "env": {
-    "CLAUDE_CODE_ENABLE_TELEMETRY": "1",
-    "ENABLE_CLAUDEAI_MCP_SERVERS": "false",
-    "OTEL_METRICS_EXPORTER": "otlp",
-    "CAVEMAN_DEFAULT_MODE": "ultracave"
   },
   "extraKnownMarketplaces": {
     "agentic-monday": {
       "source": {
         "source": "git",
         "url": "https://github.com/mondaycom/agentic-monday.git"
+      }
+    },
+    "caveman": {
+      "source": {
+        "source": "github",
+        "repo": "JuliusBrussee/caveman"
       }
     },
     "composio": {
@@ -34,82 +83,35 @@
     },
     "nx-claude-plugins": {
       "source": {
-        "repo": "nrwl/nx-ai-agents-config",
-        "source": "github"
+        "source": "github",
+        "repo": "nrwl/nx-ai-agents-config"
       }
     },
-    "caveman": {
+    "langchain-skills": {
       "source": {
-        "repo": "JuliusBrussee/caveman",
-        "source": "github"
+        "source": "github",
+        "repo": "langchain-ai/langchain-skills"
       }
     }
   },
-  "hooks": {
-    "Notification": [
-      {
-        "hooks": [
-          {
-            "command": "osascript -e 'display notification \"Claude Code needs your attention\" with title \"Claude Code\"'",
-            "type": "command"
-          }
-        ],
-        "matcher": ""
-      }
-    ]
-  },
-  "mcpServers": {},
-  "model": "sonnet",
+  "effortLevel": "medium",
   "modelSettings": {
     "claude-opus-5-5": {
       "effortLevel": "medium"
     }
   },
-  "permissions": {
-    "defaultMode": "auto",
-    "deny": [
-      "NotebookEdit",
-      "CronCreate"
-    ]
-  },
+  "autoUpdatesChannel": "latest",
+  "tui": "fullscreen",
   "skipDangerousModePermissionPrompt": true,
   "skipWorkflowUsageWarning": true,
-  "statusLine": {
-    "command": "bash ~/.claude/statusline-command.sh",
-    "type": "command"
-  },
-  "switchModelsOnFlag": true,
   "theme": "auto",
-  "tui": "fullscreen",
-  "skillOverrides": {
-    "anthropic-skills:built-in-browser": "name-only",
-    "built-in-browser": "name-only",
-    "anthropic-skills:chrome-browser": "name-only",
-    "chrome-browser": "name-only",
-    "anthropic-skills:computer-use": "name-only",
-    "computer-use": "name-only",
-    "anthropic-skills:deep-research": "name-only",
-    "deep-research": "name-only",
-    "anthropic-skills:docs": "name-only",
-    "docs": "name-only",
-    "anthropic-skills:docx": "name-only",
-    "docx": "name-only",
-    "anthropic-skills:google-workspace": "name-only",
-    "google-workspace": "name-only",
-    "anthropic-skills:import-memory": "name-only",
-    "import-memory": "name-only",
-    "anthropic-skills:morning": "name-only",
-    "morning": "name-only",
-    "anthropic-skills:pdf": "name-only",
-    "pdf": "name-only",
-    "anthropic-skills:pptx": "name-only",
-    "pptx": "name-only",
-    "anthropic-skills:skill-creator": "name-only",
-    "skill-creator": "name-only",
-    "anthropic-skills:xlsx": "name-only",
-    "xlsx": "name-only"
-  },
-  "syncClaudeAiSkills": false,
-  "syncClaudeAiPlugins": false,
-  "enableArtifact": false
+  "autoCompactEnabled": true,
+  "switchModelsOnFlag": true,
+  "agentPushNotifEnabled": true,
+  "mcpServers": {},
+  "voiceEnabled": true,
+  "voice": {
+    "enabled": true,
+    "mode": "hold"
+  }
 }

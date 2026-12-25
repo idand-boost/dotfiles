@@ -16,6 +16,11 @@ local exclude = {
   ".terraform",
   "vendor", -- Go vendored dependencies
   "target", -- Rust build output
+  "build",
+  "dist",
+  ".turbo",
+  ".cache",
+  ".DS_Store",
 }
 
 return {
